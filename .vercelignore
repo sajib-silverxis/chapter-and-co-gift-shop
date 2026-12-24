@@ -1,0 +1,8 @@
+.env
+.env.*
+.venv/
+data/
+bookstore.db
+__pycache__/
+.pytest_cache/
+.git/

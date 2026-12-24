@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Chapter & Co. — Thoughtful gifts</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little joy goes a long way. <span>Find something special →</span></div>
+  <header class="header wrap">
+    <a class="brand" href="/" aria-label="Chapter and Co home"><span class="brand-icon">✳</span><span>chapter<span class="brand-amp">&</span>co<span class="brand-dot">.</span><small>THE THOUGHTFUL GIFT SHOP</small></span></a>
+    <nav aria-label="Main navigation"><a href="#browse">Browse gifts</a><a href="#categories">Categories</a><button class="nav-link" data-open="sell">Sell a gift</button></nav>
+    <div class="header-actions"><button class="text-button" id="account-button">Sign in</button><button class="cart-button" id="cart-button" aria-label="Open cart">Bag <span id="cart-count">0</span></button></div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><span></span> LITTLE THINGS, BIG FEELINGS</div><h1>Thoughtful gifts.<br><em>Happier days.</em></h1><p>Find something special for birthdays, thank-yous, and just-because moments. Thoughtful finds for every kind of person.</p><a class="button dark" href="#browse">Explore the collection <span>↗</span></a><div class="hero-note"><span class="stars">✦ ✦ ✦</span> A little gift shop with a lot of heart</div></div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div><div class="art-book back"><span>A LITTLE<br>JOY</span><small>JUST FOR YOU</small></div><div class="art-book front"><small>MADE FOR GIVING</small><span>Something<br><i>special</i><br>for you.</span><div class="art-flower">✿</div><small>CHAPTER & CO.</small></div><div class="art-caption">A LITTLE JOY, JUST FOR YOU <span>↗</span></div></div>
+    </section>
+    <div class="perks"><div class="wrap perks-inner"><span>✳ &nbsp; GIFTS WITH CHARACTER</span><span>♡ &nbsp; CURATED WITH CARE</span><span>✧ &nbsp; JOY FOR EVERYONE</span><span>↗ &nbsp; FIND SOMETHING SPECIAL</span></div></div>
+    <section class="catalog wrap" id="browse"><div class="section-heading"><div><div class="eyebrow"><span></span> THE GIFT SHOP</div><h2>Something worth giving<span>.</span></h2><p>A thoughtful collection for special people and everyday moments.</p></div><div class="search-wrap"><label class="sr-only" for="search">Search gifts</label><span>⌕</span><input id="search" placeholder="Search gift or maker..."></div></div>
+      <div class="catalog-tools" id="categories"><div id="filters" class="filters" aria-label="Gift categories"></div><span class="results" id="results"></span></div>
+      <div id="books" class="book-grid" aria-live="polite"><p>Loading gifts…</p></div>
+      <div class="catalog-end">GOOD GIFTS ARE MEANT TO BE SHARED <span>✳</span></div>
+    </section>
+    <section class="story-band"><div class="wrap story-inner"><div class="story-star">✳</div><div><div class="eyebrow">A HOME FOR THOUGHTFUL FINDS</div><h2>Have a gift to share?</h2><p>List your thoughtful finds and help someone make another person's day.</p></div><button class="button light" data-open="sell">Start selling <span>↗</span></button></div></section>
+  </main>
+  <footer class="wrap footer"><div><div class="footer-brand">chapter&co<span>.</span></div><p>For the joy of giving.</p></div><div>MADE FOR THOUGHTFUL GIVERS<br><span>© Chapter & Co. · A little gift shop with a lot of heart.</span></div></footer>
+  <dialog id="modal"><div class="modal-top"><span id="modal-label">CHAPTER & CO.</span><button id="close-modal" aria-label="Close">×</button></div><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
