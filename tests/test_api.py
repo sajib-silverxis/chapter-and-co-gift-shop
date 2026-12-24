@@ -76,7 +76,10 @@ def test_read_only_demo(monkeypatch, tmp_path):
 
     monkeypatch.setattr(main, "DATA_FILE", tmp_path / "private.json")
     main.DATA_FILE.write_text('{"users": [], "listings": [], "orders": []}', encoding="utf-8")
+    monkeypatch.delenv("SECRET_KEY", raising=False)
     with TestClient(demo_app) as demo:
+        assert demo.get("/health").json() == {"status": "ok"}
+        assert demo.get("/static/style.css").status_code == 200
         assert 'class="demo"' in demo.get("/").text
         assert len(demo.get("/listings").json()) == 8
         assert len(demo.get("/listings", params={"q": "Meadow Studio"}).json()) == 2
